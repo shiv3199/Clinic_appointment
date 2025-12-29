@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patients</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .navbar{
+        position: sticky;
+        top: 0;
+      }
+      nav {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+      }
+      nav ul {
+        display: flex;
+        gap: 10px;
+        justify-content: flex-end;
+        align-items: center;
+      }
+      nav ul li {
+        list-style: none;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f4f6f8;
+        padding: 20px;
+      }
+      table{
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px auto auto 0px;
+      }
+      table, td{
+        border: 2px solid black;
+        height: 50px;
+        border-radius: 5px;
+        text-align: center;
+      }
+      nav ul li a{
+        text-decoration: none;
+        color: black;
+    }
+     footer{
+        margin: 10px 0 0 0;
+        text-align: center;
+    }
+    </style>
+  </head>
+  <body>
+    <section class="navbar">
+        <nav>
+            <h1>Clinic</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="patientQueue.html">Patients</a></li>
+                <li>Logout</li>
+            </ul>
+        </nav>
+    </section>
+    <section>
+      <table>
+        <th>
+          <tr>
+            <td>Name</td>
+            <td>Phone</td>
+            <td>Email</td>
+            <td>link</td>
+          </tr>
+        </th>
+        <tr>
+          <td>Raju</td>
+          <td>9998885557</td>
+          <td>emial@email.com</td>
+          <td><a href="/doctorAdmin.html">View</a></td>
+        </tr>
+        <tr>
+          <td>Babu Bhaiya</td>
+          <td>2222222222</td>
+          <td>Babu@email.com</td>
+          <td><a href="/doctorAdmin.html">View</a></td>
+        </tr>
+      </table>
+    </section>
+    <footer>
+    <h5>Copyright@shivam</h5>
+  </footer>
+  </body>
+</html>

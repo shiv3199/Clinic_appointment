@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doctor Admin</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      nav {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+      }
+      nav ul {
+        display: flex;
+        gap: 10px;
+        justify-content: flex-end;
+        align-items: center;
+      }
+      nav ul li {
+        list-style: none;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f4f6f8;
+        padding: 20px;
+      }
+      .container {
+        max-width: 700px;
+        margin: auto;
+        background: #ffffff;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      }
+      h2 {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+      label {
+        font-weight: 600;
+        display: block;
+        margin: 12px 0 6px;
+      }
+      input,
+      select,
+      textarea {
+        width: 100%;
+        padding: 10px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+      }
+      textarea {
+        min-height: 80px;
+        resize: vertical;
+      }
+      .row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      button {
+        margin-top: 18px;
+        width: 100%;
+        padding: 12px;
+        background: #2c7cf3;
+        border: none;
+        color: white;
+        font-size: 16px;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #1e63c5;
+      }
+      #checkbox {
+        text-align: left;
+      }
+      nav ul li a{
+        text-decoration: none;
+        color: black;
+    }
+    footer{
+        margin: 10px 0 0 0;
+        text-align: center;
+    }
+    .navbar{
+        position: sticky;
+        top: 0;
+    }
+    </style>
+  </head>
+  <body>
+    <section class="navbar">
+        <nav>
+            <h1>Clinic</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="patientQueue.html">Patients</a></li>
+                <li>Logout</li>
+            </ul>
+        </nav>
+    </section>
+    <div class="container">
+      <h2>Registered Patient</h2>
+
+      <form action="#" method="post">
+        <label>Date (DD/MM/YYYY)</label>
+        <label>29/12/2025</label>
+
+        <label>Full Name</label>
+        <h3>Raju</h3>
+
+        <div class="row">
+          <div>
+            <label>Age</label>
+            <h3>23</h3>
+          </div>
+
+          <div>
+            <label>Gender</label>
+            <h3>Male</h3>
+          </div>
+        </div>
+
+        <label>Phone Number</label>
+        <h3>9888985555</h3>
+
+        <label>Address</label>
+        <p>Delhi,India</p>
+
+        <label>Reason for Visit</label>
+        <h3>Sugar</h3>
+
+        <label>Allergies (if any)</label>
+        <ol>
+          <li>NA</li>
+          <li>NA</li>
+          <li>NA</li>
+        </ol>
+
+        <label>Current Medications</label>
+        <h3>NA</h3>
+
+        <label>Past Illness / Surgery</label>
+        <h3>NA</h3>
+
+        <label> Recommended Medication </label>
+        <textarea name="recommended-medication" id=""></textarea>
+
+        <label> Next Appointment</label>
+        <input type="date" name="visit_date" required />
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+    <footer>
+    <h5>Copyright@shivam</h5>
+  </footer>
+  </body>
+</html>
